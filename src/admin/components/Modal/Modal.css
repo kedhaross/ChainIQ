@@ -1,0 +1,200 @@
+/* BINANCE-STYLE MODAL */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 2000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.modal.active {
+  display: flex;
+  opacity: 1;
+}
+
+.modal .modal-content {
+  background: #1E2026;
+  border: 1px solid #2B3139;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 480px;
+  padding: 16px;
+  position: relative;
+  transform: translateY(-10px);
+  transition: transform 0.2s ease;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.modal.active .modal-content {
+  transform: translateY(0);
+}
+
+.modal .modal-content.modal-lg  { max-width: 660px; }
+.modal .modal-content.modal-xl  { max-width: 900px; }
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #2B3139;
+}
+
+.modal-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #EAECEF;
+  margin: 0;
+}
+
+.modal-close-btn {
+  background: none;
+  border: none;
+  color: #848E9C;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.modal-close-btn:hover {
+  color: #EAECEF;
+  background-color: #2B3139;
+}
+
+.modal-body {
+  color: #EAECEF;
+  font-size: 14px;
+}
+
+.modal-button-group {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #2B3139;
+}
+
+@media (max-width: 640px) {
+  .modal-button-group,
+  .modal-footer {
+    flex-direction: column;
+    justify-content: stretch;
+    gap: 8px;
+  }
+  .modal-button-group > *,
+  .modal-footer > * {
+    width: 100%;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+
+/* Modal buttons */
+.modal .super-admin-btn,
+.modal .super-admin-btn-success,
+.modal .super-admin-btn-secondary {
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  border: none;
+}
+
+.modal .super-admin-btn-success {
+  background: #2B3139;
+  color: #EAECEF;
+  border: 1px solid #474D57;
+}
+.modal .super-admin-btn-success:hover:not(:disabled) {
+  background: #474D57;
+  border-color: #5E6673;
+}
+
+.modal .super-admin-btn-secondary {
+  background: transparent;
+  color: #848E9C;
+  border: 1px solid #474D57;
+}
+.modal .super-admin-btn-secondary:hover:not(:disabled) {
+  border-color: #848E9C;
+  color: #EAECEF;
+  background: rgba(255,255,255,0.04);
+}
+
+/* Modal inputs */
+.modal input[type="text"],
+.modal input[type="password"],
+.modal input[type="email"],
+.modal input[type="number"],
+.modal textarea,
+.modal select {
+  width: 100%;
+  padding: 8px 12px;
+  background: #2B3139;
+  border: 1px solid #474D57;
+  border-radius: 4px;
+  color: #EAECEF;
+  font-size: 13px;
+  transition: border-color 0.15s ease;
+  font-family: inherit;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.modal input[type="text"]:focus,
+.modal input[type="password"]:focus,
+.modal input[type="email"]:focus,
+.modal input[type="number"]:focus,
+.modal textarea:focus,
+.modal select:focus {
+  border-color: #F0B90B;
+}
+
+.modal input::placeholder,
+.modal textarea::placeholder {
+  color: #707A8A;
+}
+
+.modal label {
+  display: block;
+  margin-bottom: 6px;
+  color: #848E9C;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.modal-form-group {
+  margin-bottom: 16px;
+}
+
+.modal select {
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" fill="%23848E9C" viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 28px;
+  cursor: pointer;
+}
+
+.modal select option {
+  background: #1E2026;
+  color: #EAECEF;
+}

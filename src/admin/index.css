@@ -1,0 +1,1216 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================
+   BINANCE DESIGN SYSTEM - EXACT TOKENS
+   ========================================== */
+:root {
+    /* Backgrounds */
+    --bg-dark:       #0B0E11;
+    --bg-dark-gray:  #161A1E;
+    --bg-gray:       #1E2026;
+    --bg-elevated:   #2B3139;
+    --bg-input:      #181A20;
+
+    /* Borders */
+    --border:        #2B3139;
+    --border-light:  #474D57;
+
+    /* Text */
+    --text-primary:   #EAECEF;
+    --text-secondary: #848E9C;
+    --text-tertiary:  #707A8A;
+
+    /* Accent */
+    --accent-yellow:  #F0B90B;
+    --accent-yellow-h: #FCD535;
+    --accent-green:   #0ECB81;
+    --accent-red:     #F6465D;
+    --accent-blue:    #1E90FF;
+
+    /* Highlight */
+    --highlight:      rgba(240, 185, 11, 0.08);
+
+    /* Font */
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-color-primary: var(--text-primary);
+    --button-color: var(--accent-yellow);
+    --card-color:   var(--bg-gray);
+}
+
+/* ==========================================
+   RESET & BASE
+   ========================================== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body, #root {
+    height: 100%;
+}
+
+body {
+    font-family: var(--font-family);
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.5;
+    overflow-x: hidden;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: var(--font-family);
+    cursor: pointer;
+}
+
+.hidden { display: none !important; }
+
+/* ==========================================
+   SCROLLBAR — BINANCE STYLE (thin, dark)
+   ========================================== */
+::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--bg-elevated);
+    border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--border-light);
+}
+* {
+    scrollbar-width: thin;
+    scrollbar-color: var(--bg-elevated) transparent;
+}
+
+/* ==========================================
+   LAYOUT
+   ========================================== */
+.app-wrapper {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.main-panel {
+    flex-grow: 1;
+    overflow-y: auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    padding: 20px 24px;
+    flex: 1;
+}
+
+/* ==========================================
+   SIDEBAR — BINANCE STYLE
+   ========================================== */
+.sidebar {
+    width: 220px;
+    background: var(--bg-dark-gray);
+    border-right: 1px solid var(--border);
+    padding: 0;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: width 0.2s ease;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 60px;
+    padding: 0 16px;
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+}
+
+.sidebar-logo {
+    width: 24px;
+    height: 24px;
+    background: var(--accent-yellow);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--bg-dark);
+    flex-shrink: 0;
+}
+
+.sidebar-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: 0.01em;
+}
+
+.sidebar-nav {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px 0;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 400;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    border-left: 2px solid transparent;
+    gap: 10px;
+}
+
+.sidebar-nav a:hover {
+    background-color: var(--highlight);
+    color: var(--text-primary);
+}
+
+.sidebar-nav a.active {
+    background-color: var(--highlight);
+    color: var(--accent-yellow);
+    font-weight: 500;
+    border-left-color: var(--accent-yellow);
+}
+
+.sidebar-nav a i {
+    width: 14px;
+    text-align: center;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.sidebar-footer {
+    border-top: 1px solid var(--border);
+    padding: 8px 0;
+}
+
+.sidebar-footer a {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 400;
+    gap: 10px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    border-left: 2px solid transparent;
+}
+
+.sidebar-footer a:hover {
+    background-color: rgba(246, 70, 93, 0.08);
+    color: var(--accent-red);
+}
+
+.sidebar-footer a i {
+    width: 14px;
+    text-align: center;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+/* ==========================================
+   HEADER — BINANCE STYLE
+   ========================================== */
+.main-header {
+    height: 60px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--border);
+    background-color: var(--bg-dark-gray);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.main-header-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.main-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-bar {
+    position: relative;
+}
+
+.search-bar input {
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 7px 12px 7px 32px;
+    color: var(--text-primary);
+    width: 220px;
+    font-size: 13px;
+    transition: border-color 0.15s ease, width 0.2s ease;
+    outline: none;
+}
+
+.search-bar input::placeholder {
+    color: var(--text-tertiary);
+}
+
+.search-bar input:focus {
+    border-color: var(--accent-yellow);
+    width: 260px;
+}
+
+.search-bar i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-tertiary);
+    font-size: 12px;
+}
+
+.notification-bell {
+    position: relative;
+    color: var(--text-secondary);
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.15s ease;
+}
+
+.notification-bell:hover {
+    color: var(--text-primary);
+}
+
+.notification-bell .dot {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    width: 6px;
+    height: 6px;
+    background-color: var(--accent-red);
+    border-radius: 50%;
+    border: 1px solid var(--bg-dark-gray);
+}
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.admin-profile img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.admin-profile-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.admin-profile-role {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+/* ==========================================
+   BUTTONS — BINANCE STYLE (flat, no gradients)
+   ========================================== */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    background: var(--accent-yellow);
+    color: #1E2026;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    white-space: nowrap;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-yellow-h);
+}
+
+.btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+    white-space: nowrap;
+}
+
+.btn-secondary:hover {
+    border-color: var(--accent-yellow);
+    color: var(--accent-yellow);
+    background-color: var(--highlight);
+}
+
+.btn-submit-card {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background: var(--accent-yellow);
+    color: #1E2026;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    margin-top: 12px;
+}
+
+.btn-submit-card:hover {
+    background-color: var(--accent-yellow-h);
+}
+
+.btn-icon {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: color 0.15s ease;
+    padding: 2px 4px;
+    font-size: 12px;
+}
+
+.btn-icon:hover {
+    color: var(--accent-yellow);
+}
+
+/* Small table action buttons */
+.btn-small {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.15s ease, opacity 0.15s ease;
+    margin-right: 4px;
+    white-space: nowrap;
+    border: none;
+}
+
+.btn-delete {
+    background-color: rgba(246, 70, 93, 0.12);
+    color: var(--accent-red);
+    border: 1px solid rgba(246, 70, 93, 0.2);
+}
+.btn-delete:hover { background-color: rgba(246, 70, 93, 0.2); }
+
+.btn-edit, .btn-edit-name, .btn-edit-email {
+    background-color: rgba(30, 144, 255, 0.12);
+    color: var(--accent-blue);
+    border: 1px solid rgba(30, 144, 255, 0.2);
+}
+.btn-edit:hover, .btn-edit-name:hover, .btn-edit-email:hover { background-color: rgba(30, 144, 255, 0.2); }
+
+.btn-password, .btn-pin {
+    background-color: rgba(240, 185, 11, 0.12);
+    color: var(--accent-yellow);
+    border: 1px solid rgba(240, 185, 11, 0.2);
+}
+.btn-password:hover, .btn-pin:hover { background-color: rgba(240, 185, 11, 0.2); }
+
+.btn-otp, .btn-accept {
+    background-color: rgba(14, 203, 129, 0.12);
+    color: var(--accent-green);
+    border: 1px solid rgba(14, 203, 129, 0.2);
+}
+.btn-otp:hover, .btn-accept:hover { background-color: rgba(14, 203, 129, 0.2); }
+
+.btn-freeze {
+    background-color: rgba(30, 144, 255, 0.12);
+    color: var(--accent-blue);
+    border: 1px solid rgba(30, 144, 255, 0.2);
+}
+.btn-freeze:hover { background-color: rgba(30, 144, 255, 0.2); }
+
+.btn-audit {
+    background-color: var(--bg-elevated);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+}
+.btn-audit:hover { border-color: var(--accent-yellow); color: var(--accent-yellow); }
+
+/* ==========================================
+   FORMS — BINANCE STYLE
+   ========================================== */
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-label, label {
+    display: block;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.form-input,
+.form-select,
+.form-textarea,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 12px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-family: var(--font-family);
+    outline: none;
+    transition: border-color 0.15s ease;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus,
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--accent-yellow);
+}
+
+.form-input::placeholder,
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-tertiary);
+}
+
+.form-select,
+select {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" fill="%23848E9C" viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 28px;
+    cursor: pointer;
+}
+
+/* Select options dark styling */
+select option {
+    background: var(--bg-gray);
+    color: var(--text-primary);
+}
+
+.form-textarea,
+textarea {
+    resize: vertical;
+    min-height: 80px;
+    line-height: 1.5;
+}
+
+.form-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.form-row > .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+    .form-row { flex-direction: column; gap: 0; }
+    .form-row > .form-group { margin-bottom: 14px; }
+}
+
+.inline-field-with-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+/* ==========================================
+   CHECKBOXES — BINANCE STYLE (square, yellow)
+   ========================================== */
+input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    border: 1px solid var(--border-light);
+    border-radius: 2px;
+    background: var(--bg-elevated);
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+    flex-shrink: 0;
+}
+
+input[type="checkbox"]:checked {
+    background: var(--accent-yellow);
+    border-color: var(--accent-yellow);
+}
+
+input[type="checkbox"]:checked::after {
+    content: '';
+    position: absolute;
+    left: 3px;
+    top: 1px;
+    width: 5px;
+    height: 8px;
+    border: 2px solid #1E2026;
+    border-top: none;
+    border-left: none;
+    transform: rotate(45deg);
+}
+
+input[type="checkbox"]:hover:not(:checked) {
+    border-color: var(--accent-yellow);
+}
+
+/* ==========================================
+   TOGGLE SWITCH — BINANCE STYLE
+   ========================================== */
+.toggle-switch-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 22px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-light);
+    transition: 0.2s;
+    border-radius: 22px;
+}
+
+.toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 2px;
+    bottom: 2px;
+    background-color: var(--text-secondary);
+    transition: 0.2s;
+    border-radius: 50%;
+}
+
+input:checked + .toggle-slider {
+    background-color: var(--accent-yellow);
+    border-color: var(--accent-yellow);
+}
+
+input:checked + .toggle-slider:before {
+    transform: translateX(18px);
+    background-color: #1E2026;
+}
+
+/* ==========================================
+   CARDS / SECTIONS — BINANCE STYLE
+   ========================================== */
+.admin-section {
+    background: var(--bg-gray);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.admin-section-header {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.dashboard-card {
+    background: var(--bg-gray);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    transition: border-color 0.15s ease;
+}
+
+.dashboard-card:hover {
+    border-color: var(--border-light);
+}
+
+/* ==========================================
+   TABLES — BINANCE STYLE (compact, clean)
+   ========================================== */
+.admin-table-container {
+    border-radius: 4px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.admin-table th {
+    padding: 10px 16px;
+    text-align: left;
+    background-color: var(--bg-gray);
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+}
+
+.admin-table td {
+    padding: 10px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-primary);
+    vertical-align: middle;
+}
+
+.admin-table tr:last-child td {
+    border-bottom: none;
+}
+
+.admin-table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.admin-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Table action buttons inherit .btn-small above */
+.admin-table td .btn-small { }
+
+/* ==========================================
+   STATUS BADGES — BINANCE STYLE
+   ========================================== */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.status-active, .kyc-status-verified {
+    color: var(--accent-green);
+    background-color: rgba(14, 203, 129, 0.1);
+}
+
+.status-pending, .kyc-status-pending {
+    color: var(--accent-yellow);
+    background-color: rgba(240, 185, 11, 0.1);
+}
+
+.status-suspended, .status-frozen, .status-deprecated {
+    color: var(--accent-blue);
+    background-color: rgba(30, 144, 255, 0.1);
+}
+
+.status-deleted, .status-blacklisted, .kyc-status-not-submitted {
+    color: var(--accent-red);
+    background-color: rgba(246, 70, 93, 0.1);
+}
+
+/* Lead status badges */
+.status-new         { color: var(--accent-green);  background-color: rgba(14, 203, 129, 0.1); }
+.status-in-line     { color: var(--accent-blue);   background-color: rgba(30, 144, 255, 0.1); }
+.status-no-answer   { color: var(--text-secondary); background-color: rgba(132, 142, 156, 0.1); }
+.status-callback    { color: var(--accent-yellow);  background-color: rgba(240, 185, 11, 0.1); }
+.status-not-interested { color: var(--accent-red); background-color: rgba(246, 70, 93, 0.1); }
+.status-deposit     { color: #00C8FF; background-color: rgba(0, 200, 255, 0.1); }
+.status-invalid     { color: var(--text-tertiary); background-color: rgba(112, 122, 138, 0.1); }
+
+/* ==========================================
+   MODAL — BINANCE STYLE
+   ========================================== */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.modal.active {
+    display: flex;
+    opacity: 1;
+}
+
+.modal .modal-content {
+    background: var(--bg-gray);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    width: 90%;
+    max-width: 480px;
+    padding: 28px;
+    position: relative;
+    transform: translateY(-12px);
+    transition: transform 0.2s ease;
+    overflow-y: auto;
+    max-height: 90vh;
+}
+
+.modal.active .modal-content {
+    transform: translateY(0);
+}
+
+.modal .modal-content.modal-lg {
+    max-width: 660px;
+}
+
+.modal .modal-content.modal-xl {
+    max-width: 900px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.modal-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.modal-close-btn {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    font-size: 18px;
+    cursor: pointer;
+    transition: color 0.15s ease;
+    padding: 4px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+}
+
+.modal-close-btn:hover {
+    color: var(--text-primary);
+    background: var(--bg-elevated);
+}
+
+.modal-body {
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+.modal-button-group {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+/* ==========================================
+   DROPDOWNS — BINANCE STYLE
+   ========================================== */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    z-index: 100;
+    background: var(--bg-gray);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 4px 0;
+    min-width: 160px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown-menu a,
+.dropdown-menu button,
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 400;
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu button:hover,
+.dropdown-item:hover {
+    background-color: var(--highlight);
+    color: var(--accent-yellow);
+}
+
+/* ==========================================
+   PAGINATION — BINANCE STYLE
+   ========================================== */
+.pagination-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pagination-controls button,
+.pagination-controls span {
+    min-width: 28px;
+    height: 28px;
+    padding: 0 8px;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+    background-color: var(--bg-gray);
+    color: var(--text-secondary);
+    cursor: pointer;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.pagination-controls button:hover {
+    border-color: var(--accent-yellow);
+    color: var(--accent-yellow);
+    background-color: var(--highlight);
+}
+
+.pagination-controls button:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+}
+
+.pagination-controls span.active {
+    background-color: var(--accent-yellow);
+    color: #1E2026;
+    font-weight: 600;
+    border-color: var(--accent-yellow);
+}
+
+.no-results-row td {
+    text-align: center;
+    padding: 32px;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+/* ==========================================
+   TABS — BINANCE STYLE
+   ========================================== */
+.tab-row {
+    display: flex;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 16px;
+    gap: 0;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: color 0.15s ease, border-bottom-color 0.15s ease;
+    margin-bottom: -1px;
+    white-space: nowrap;
+}
+
+.tab-btn:hover {
+    color: var(--text-primary);
+}
+
+.tab-btn.active {
+    color: var(--accent-yellow);
+    border-bottom-color: var(--accent-yellow);
+}
+
+/* Crypto tabs */
+.crypto-tab {
+    padding: 10px 18px;
+    border-bottom: 2px solid transparent;
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 13px;
+    transition: color 0.15s ease, border-bottom-color 0.15s ease;
+    white-space: nowrap;
+    cursor: pointer;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    margin-bottom: -1px;
+}
+
+.crypto-tab:hover { color: var(--text-primary); }
+.crypto-tab.active { color: var(--accent-yellow); border-bottom-color: var(--accent-yellow); }
+
+.crypto-tab-pane { animation: binanceFadeIn 0.2s ease; }
+
+@keyframes binanceFadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* ==========================================
+   NOTIFICATION TOAST — BINANCE STYLE
+   ========================================== */
+.notification-toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 16px;
+    border-radius: 4px;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 500;
+    z-index: 9999;
+    display: none;
+    animation: bnbToast 3s ease-in-out;
+    border-left: 3px solid var(--accent-yellow);
+    background: var(--bg-gray);
+    border-top: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    max-width: 320px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes bnbToast {
+    0%, 100% { opacity: 0; transform: translateX(20px); }
+    10%, 90%  { opacity: 1; transform: translateX(0); }
+}
+
+/* ==========================================
+   ACTIVITY FEED — BINANCE STYLE
+   ========================================== */
+.activity-feed {
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    gap: 10px;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 11px;
+}
+
+.activity-icon.login         { background-color: rgba(14, 203, 129, 0.1);  color: var(--accent-green); }
+.activity-icon.failed-login  { background-color: rgba(246, 70, 93, 0.1);   color: var(--accent-red); }
+.activity-icon.password-change { background-color: rgba(240, 185, 11, 0.1); color: var(--accent-yellow); }
+
+.activity-details  { flex-grow: 1; }
+.activity-message  { font-size: 13px; color: var(--text-primary); }
+.activity-timestamp { font-size: 11px; color: var(--text-tertiary); margin-top: 2px; }
+
+/* ==========================================
+   CRYPTO / ADDRESS CELLS
+   ========================================== */
+.address-cell { display: flex; align-items: center; gap: 6px; }
+.address-text {
+    font-family: 'Courier New', monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 140px;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+.asset-cell { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 13px; }
+.asset-logo { width: 20px; height: 20px; background-color: var(--bg-elevated); border-radius: 50%; }
+
+/* ==========================================
+   EXPANDABLE TABLE ROWS
+   ========================================== */
+.client-row td { cursor: pointer; }
+.expand-icon { transition: transform 0.2s ease; }
+.client-row.expanded .expand-icon { transform: rotate(90deg); }
+.sub-table-row { display: none; }
+.sub-table-row.show { display: table-row; }
+.sub-table-container {
+    padding: 12px 16px 12px 40px;
+    background-color: var(--bg-dark);
+    border-radius: 4px;
+}
+.sub-table-row > td { border-bottom: 1px solid var(--border); }
+
+/* ==========================================
+   AUDIT LOG
+   ========================================== */
+.audit-entry {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+.audit-entry:last-child { border-bottom: none; }
+.audit-entry p { margin: 0; color: var(--text-primary); }
+.audit-entry span { font-size: 11px; color: var(--text-secondary); }
+
+/* ==========================================
+   QR CODE
+   ========================================== */
+#qr-code-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    padding: 16px;
+    border-radius: 4px;
+}
+
+/* ==========================================
+   MISC UTILITY CLASSES (BINANCE SPACING)
+   ========================================== */
+.user-search-result-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    font-size: 13px;
+}
+.user-search-result-item:hover {
+    background-color: var(--highlight);
+}
+
+fieldset:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+#client-address-form-group { display: none; }
+
+/* Status dot */
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.status-dot.online  { background-color: var(--accent-green); }
+.status-dot.offline { background-color: var(--text-tertiary); }

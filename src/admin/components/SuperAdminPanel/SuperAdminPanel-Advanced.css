@@ -1,0 +1,45 @@
+/* BINANCE-STYLE SUPER ADMIN PANEL - ADVANCED */
+
+/* Minimal ripple — removed heavy animation effects */
+.super-admin-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Active tab — flat Binance style, no glow */
+.super-admin-tab-btn.active {
+  box-shadow: none;
+}
+
+/* Card — flat, no shimmer */
+.super-admin-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.super-admin-card::before {
+  display: none;
+}
+
+/* Table row underline animation — removed */
+.super-admin-table tbody tr::after {
+  display: none;
+}
+
+/* Status Badge — no pulse */
+.status-badge {
+  position: relative;
+}
+
+/* Filter button active state */
+.filter-column.filtered .column-filter-btn {
+  color: #F0B90B;
+}
+
+/* Input focus ring — Binance yellow, no shadow */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  border-color: #F0B90B;
+}

@@ -1,0 +1,446 @@
+
+> chain-iq-frontend@0.1.0 start
+> cross-env PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:2082) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2082) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 11:136:[22m   'bulkImportLeads' is defined but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:202:[22m   'getLead' is defined but never used                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 13:8:[22m     'Dashboard' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 16:8:[22m     'Balances' is defined but never used                                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:8:[22m     'Transactions' is defined but never used                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 18:8:[22m     'CardManagement' is defined but never used                                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 19:8:[22m     'CryptoAddresses' is defined but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 24:8:[22m     'Modal' is defined but never used                                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 55:3:[22m     'faBalanceScale' is defined but never used                                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 56:3:[22m     'faExchangeAlt' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 57:3:[22m     'faCreditCard' is defined but never used                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 58:3:[22m     'faCoins' is defined but never used                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 409:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 842:10:[22m   'managerId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 842:21:[22m   'setManagerId' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 864:10:[22m   'editingStaffId' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 865:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 866:10:[22m   'editingValue' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 870:10:[22m   'isEditModalOpen' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 871:10:[22m   'editModalTitle' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 872:10:[22m   'editModalType' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 873:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 908:9:[22m    'changeStaffPassword' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 929:9:[22m    'changeStaffName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1027:9:[22m   'onlineManagers' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 1232:10:[22m  'leadUploadMode' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 1232:26:[22m  'setLeadUploadMode' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 1233:10:[22m  'uploadStatus' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 1233:24:[22m  'setUploadStatus' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1234:10:[22m  'uploadOfficeId' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 1234:26:[22m  'setUploadOfficeId' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 1235:10:[22m  'uploadTeamId' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 1235:24:[22m  'setUploadTeamId' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1236:10:[22m  'uploadAgentId' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1236:25:[22m  'setUploadAgentId' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 1237:10:[22m  'manualLead' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 1237:22:[22m  'setManualLead' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1238:10:[22m  'csvPreview' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 1238:22:[22m  'setCsvPreview' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2361:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 2361:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2362:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 2362:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2379:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2379:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 3047:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 3053:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 3053:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 3159:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 3341:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 3360:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3381:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 3387:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3427:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 5217:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5723:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5786:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6539:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 90) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin/components/CardManagement/CardManagement.jsx
+  [1mLine 5:10:[22m  'FontAwesomeIcon' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:10:[22m  'faPen' is defined but never used            [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:17:[22m  'faThumbtack' is defined but never used      [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:30:[22m  'faSnowflake' is defined but never used      [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:43:[22m  'faBan' is defined but never used            [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/CryptoAddresses/CryptoAddresses.jsx
+  [1mLine 4:10:[22m   'getAssetInfo' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:39:[22m   'generatePlaceholderAddress' is defined but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:46:[22m   'faChevronRight' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 356:6:[22m  React Hook useEffect has a missing dependency: 'searchUsers'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 378:9:[22m  'globalTotalPages' is assigned a value but never used                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 393:9:[22m  'clientTotalPages' is assigned a value but never used                                                           [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/Settings/Settings.jsx
+  [1mLine 101:6:[22m  React Hook React.useEffect has a missing dependency: 'tempSettings'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 11:136:[22m   'bulkImportLeads' is defined but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 11:202:[22m   'getLead' is defined but never used                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 13:8:[22m     'Dashboard' is defined but never used                                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 16:8:[22m     'Balances' is defined but never used                                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 17:8:[22m     'Transactions' is defined but never used                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 18:8:[22m     'CardManagement' is defined but never used                                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 19:8:[22m     'CryptoAddresses' is defined but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 24:8:[22m     'Modal' is defined but never used                                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 55:3:[22m     'faBalanceScale' is defined but never used                                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 56:3:[22m     'faExchangeAlt' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 57:3:[22m     'faCreditCard' is defined but never used                                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 58:3:[22m     'faCoins' is defined but never used                                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 409:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 842:10:[22m   'managerId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 842:21:[22m   'setManagerId' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 864:10:[22m   'editingStaffId' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 865:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 866:10:[22m   'editingValue' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 870:10:[22m   'isEditModalOpen' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 871:10:[22m   'editModalTitle' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 872:10:[22m   'editModalType' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 873:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 908:9:[22m    'changeStaffPassword' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 929:9:[22m    'changeStaffName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1027:9:[22m   'onlineManagers' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 1232:10:[22m  'leadUploadMode' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 1232:26:[22m  'setLeadUploadMode' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 1233:10:[22m  'uploadStatus' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 1233:24:[22m  'setUploadStatus' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1234:10:[22m  'uploadOfficeId' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 1234:26:[22m  'setUploadOfficeId' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 1235:10:[22m  'uploadTeamId' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 1235:24:[22m  'setUploadTeamId' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1236:10:[22m  'uploadAgentId' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1236:25:[22m  'setUploadAgentId' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 1237:10:[22m  'manualLead' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 1237:22:[22m  'setManualLead' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1238:10:[22m  'csvPreview' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 1238:22:[22m  'setCsvPreview' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2361:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 2361:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2362:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 2362:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2379:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2379:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 3047:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 3053:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 3053:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 3159:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 3341:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 3360:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3381:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 3387:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3427:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 5217:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5723:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5786:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6539:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 90) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin/components/CardManagement/CardManagement.jsx
+  [1mLine 5:10:[22m  'FontAwesomeIcon' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:10:[22m  'faPen' is defined but never used            [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:17:[22m  'faThumbtack' is defined but never used      [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:30:[22m  'faSnowflake' is defined but never used      [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:43:[22m  'faBan' is defined but never used            [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/CryptoAddresses/CryptoAddresses.jsx
+  [1mLine 4:10:[22m   'getAssetInfo' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:39:[22m   'generatePlaceholderAddress' is defined but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:46:[22m   'faChevronRight' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 356:6:[22m  React Hook useEffect has a missing dependency: 'searchUsers'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 378:9:[22m  'globalTotalPages' is assigned a value but never used                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 393:9:[22m  'clientTotalPages' is assigned a value but never used                                                           [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/Settings/Settings.jsx
+  [1mLine 101:6:[22m  React Hook React.useEffect has a missing dependency: 'tempSettings'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[31mProxy error:[39m Could not proxy request [36m/api.php/crypto-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/notifications[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/platform-settings[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/crypto-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/notifications[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/platform-settings[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/offices[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/teams[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/users[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/crypto-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/notifications[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/teams[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/offices[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/platform-settings[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/users[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/platform-settings[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/notifications[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/crypto-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/teams[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/users[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/crypto-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/offices[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/notifications[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/teams[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/crypto-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/users[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/offices[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/notifications[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/platform-settings[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/platform-settings[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/offices[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/teams[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/users[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/crypto-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/platform-settings[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/notifications[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/offices[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/teams[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/users[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/crypto-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/notifications[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/platform-settings[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/leads[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/transaction-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[31mProxy error:[39m Could not proxy request [36m/api.php/card-data[39m from [36ma148b62c-e2be-4105-9231-f6e25525320e-00-24m8kp7gexa2y.worf.replit.dev[39m to [36mhttp://127.0.0.1:8000[39m.
+See https://nodejs.org/api/errors.html#errors_common_system_errors for more information ([36mECONNREFUSED[39m).
+
+[2J[3J[HCompiling...
